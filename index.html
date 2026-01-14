@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfólio | Data Analytics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<script>
+let index = 0;
+const track = document.getElementById("carouselTrack");
+
+function moveSlide(direction) {
+  const slides = document.querySelectorAll(".slide");
+  index += direction;
+
+  if (index < 0) index = slides.length - 1;
+  if (index >= slides.length) index = 0;
+
+  track.style.transform = `translateX(-${index * 100}%)`;
+}
+</script>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">DataAnalytics</h1>
+      <nav>
+        <a href="#dashboards">Projetos</a>
+        <a href="#case">Case</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato" class="btn">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h2>Transformando <span>dados</span><br>em decisões estratégicas</h2>
+      <p>
+        Data Analyst focado em transformar dados em decisões de negócio. Atuo analisando comportamento de clientes, desempenho comercial e indicadores financeiros para identificar oportunidades de crescimento, reduzir perdas e apoiar estratégias mais inteligentes. Meu trabalho é conectar números à realidade da empresa, traduzindo dados complexos em insights claros, acionáveis e orientados a resultado
+    </p>
+
+      <div class="hero-buttons">
+        <a href="#dashboards" class="btn-primary">Ver projetos</a>
+        <a href="#case" class="btn-outline">Ver case</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+<section id="dashboards" class="dash-section">
+  <h2>Dashboards Interativos</h2>
+
+  <select id="dashboardSelect" class="dash-select" onchange="trocarDashboard()">
+    <option value="bitrix">Relatório Bitrix</option>
+    <option value="financeiro">Business Case Financeiro</option>
+    <option value="sac">Dashboard SAC</option>
+    <option value="analise">Análise Financeira</option>
+    <option value="logistica">Dashboard Logística</option>
+    <option value="mrbolos">MR Bolos e Doces</option>
+  </select>
+
+  <div class="dash-container">
+
+    <iframe id="bitrix" class="dash-frame"
+      src="https://app.powerbi.com/view?r=eyJrIjoiNDIwY2RmMTItMzdlMC00ZGE5LTgzZDAtOGU5ZDEwZTE0YjFjIiwidCI6IjMwYzBlNzM2LWI0NzEtNGYyMC1hMzgzLTcyZDU0NWQ5NjJkMyJ9"
+      allowfullscreen></iframe>
+
+    <iframe id="financeiro" class="dash-frame hidden"
+      src="https://app.powerbi.com/view?r=eyJrIjoiZTgzZWJkNTItNTI3YS00ZWZiLTkyMTQtOGIzYjI4MDg5ZmVkIiwidCI6IjMwYzBlNzM2LWI0NzEtNGYyMC1hMzgzLTcyZDU0NWQ5NjJkMyJ9"
+      allowfullscreen></iframe>
+
+    <iframe id="sac" class="dash-frame hidden"
+      src="https://app.powerbi.com/view?r=eyJrIjoiNGI2MGRlZDQtZTEzNS00Yzg1LWJmMmMtZDE0N2YwYWE5MzVlIiwidCI6IjMwYzBlNzM2LWI0NzEtNGYyMC1hMzgzLTcyZDU0NWQ5NjJkMyJ9"
+      allowfullscreen></iframe>
+
+    <iframe id="analise" class="dash-frame hidden"
+      src="https://app.powerbi.com/view?r=eyJrIjoiMDVhZjc4Y2YtMTk2OS00MmMxLTg0MDgtZDUwNmVkMTMxN2M0IiwidCI6IjMwYzBlNzM2LWI0NzEtNGYyMC1hMzgzLTcyZDU0NWQ5NjJkMyJ9"
+      allowfullscreen></iframe>
+
+    <iframe id="logistica" class="dash-frame hidden"
+      src="https://app.powerbi.com/view?r=eyJrIjoiZGRiNDBmYjUtMjg4MC00NWU3LTliNDktNTZiODNiYmExZmRlIiwidCI6IjMwYzBlNzM2LWI0NzEtNGYyMC1hMzgzLTcyZDU0NWQ5NjJkMyJ9"
+      allowfullscreen></iframe>
+
+    <iframe id="mrbolos" class="dash-frame hidden"
+      src="https://app.powerbi.com/view?r=eyJrIjoiZGM1ZjJkNzgtODQxZS00NzM5LTgzOTEtZGQzY2FmYmZmOTgwIiwidCI6IjMwYzBlNzM2LWI0NzEtNGYyMC1hMzgzLTcyZDU0NWQ5NjJkMyJ9"
+      allowfullscreen></iframe>
+
+  </div>
+</section>
+
+
+  <!-- CASE CHURN -->
+<section id="case">
+  <h2 class="case-title">Case de Negócio — Análise de Churn</h2>
+  <p class="case-subtitle">
+    Estudo completo sobre comportamento de clientes, identificação de grupos de risco e oportunidades de retenção.
+  </p>
+
+  <div class="gamma-container">
+    <iframe 
+      src="https://gamma.app/embed/rn9g4g4f9krch9i"
+      allow="fullscreen"
+      title="Case de Data Analytics">
+    </iframe>
+  </div>
+</section>
+
+
+
+
+  <!-- SOBRE -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <h3>Sobre mim</h3>
+      <p>
+        Sobre mim
+
+Sou analista de dados focado em transformar métricas em decisões de negócio. Atuo na análise de comportamento de clientes, performance comercial e indicadores financeiros, ajudando empresas a identificar riscos, oportunidades e gargalos operacionais. Meu trabalho envolve desde a exploração e estruturação dos dados até a construção de análises que apoiam líderes na tomada de decisão.
+
+Tenho experiência em todo o ciclo de dados, incluindo automação de processos, integração de bases, pipelines de ETL e construção de dashboards gerenciais e operacionais. Trabalho com ambientes de dados que envolvem ferramentas como Microsoft Fabric, Pentaho e Apache Hop para orquestração e transformação, além de SQL e Python para análises mais avançadas e modelagem.
+
+Também atuo fortemente com Excel avançado e visualização de dados, criando relatórios e painéis que conectam times de negócio, operações e gestão. Meu foco é sempre entregar análises claras, confiáveis e acionáveis, que ajudem a melhorar retenção de clientes, eficiência operacional e resultados financeiros.
+      </p>
+
+      <p>
+        Meu trabalho não é apenas mostrar números, mas explicar por que eles acontecem e o que a empresa deve fazer para melhorar retenção, receita e eficiência.
+      </p>
+
+      <h4>Stack</h4>
+      <p>
+        Data Analytics · SQL · Python · Power BI · Microsoft Fabric · Pentaho · Apache Hop · ETL & Automação · Excel Avançado · Dashboards Gerenciais e Operacionais · Análises Avançadas · Modelagem de Dados · Visualização de Dados · Metabase
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="section dark">
+    <div class="container">
+      <h3>Contato</h3>
+      <p>Quer conversar sobre dados, projetos ou oportunidades?</p>
+      <p>
+  LinkedIn:
+  <a href="https://www.linkedin.com/in/joao-pedro-tenorio-308530175/" 
+     target="_blank" 
+     rel="noopener noreferrer">
+    <strong>joao-pedro-tenorio</strong>
+  </a>
+</p>
+
+    </div>
+  </section>
+
+</body>
+</html>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  let index = 0;
+  const track = document.getElementById("carouselTrack");
+  const slides = document.querySelectorAll(".slide");
+
+  window.moveSlide = function (direction) {
+    index += direction;
+
+    if (index < 0) index = slides.length - 1;
+    if (index >= slides.length) index = 0;
+
+    track.style.transform = `translateX(-${index * 100}%)`;
+  };
+});
+</script>
+<script>
+/* DONUT CHURN */
+new Chart(document.getElementById('churnDonut'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Clientes Ativos', 'Churn'],
+    datasets: [{
+      data: [79.63, 20.37],
+      backgroundColor: ['#38bdf8', '#f43f5e']
+    }]
+  },
+  options: {
+    plugins: { legend: { position: 'bottom' } }
+  }
+});
+
+/* CHURN POR PAÍS (exemplo — substitua se quiser) */
+new Chart(document.getElementById('countryBar'), {
+  type: 'bar',
+  data: {
+    labels: ['França','Alemanha','Espanha'],
+    datasets: [{
+      label: '% de Churn',
+      data: [32, 27, 18],
+      backgroundColor: '#60a5fa'
+    }]
+  },
+  options: {
+    indexAxis: 'y',
+    plugins: { legend: { display: false } }
+  }
+});
+
+/* FAIXA ETÁRIA — GRUPO DE RISCO */
+new Chart(document.getElementById('ageBar'), {
+  type: 'bar',
+  data: {
+    labels: ['18-30','31-40','41-50','51-60','60+'],
+    datasets: [{
+      label: '% dos clientes em churn',
+      data: [7.27, 26.41, 38.68, 21.99, 5.65],
+      backgroundColor: '#f97316'
+    }]
+  },
+  options: {
+    plugins: { legend: { display: false } }
+  }
+});
+</script>
